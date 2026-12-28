@@ -11,6 +11,13 @@
 
 ---
 
+## Скачать (последний релиз)
+
+- **[Скачать архив SolidWorks_Export_Macros_STEP_STL.zip](https://github.com/akroeg/solidworks-export-macros/releases/latest/download/SolidWorks_Export_Macros_STEP_STL.zip)** — оба готовых `.swp` с русскими именами + короткая памятка `README.txt`
+- Отдельные файлы: [STEP (`.swp`)](https://github.com/akroeg/solidworks-export-macros/releases/latest/download/ExportSTEP_PartAndAssembly.swp) · [STL (`.swp`)](https://github.com/akroeg/solidworks-export-macros/releases/latest/download/ExportSTL_PartAndAssembly.swp) · [Страница релизов](https://github.com/akroeg/solidworks-export-macros/releases/latest)
+
+---
+
 ## Содержимое репозитория
 
 | Файл | Назначение |
