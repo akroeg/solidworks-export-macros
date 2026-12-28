@@ -15,8 +15,8 @@
 
 | Файл | Назначение |
 | --- | --- |
-| [`Сохранение в степ (деталь и сборка).swp`](./Сохранение%20в%20степ%20(деталь%20и%20сборка).swp) | Готовый макрос экспорта в **STEP** (`.STEP`) |
-| [`Сохранение в стл (деталь и сборка).swp`](./Сохранение%20в%20стл%20(деталь%20и%20сборка).swp) | Готовый макрос экспорта в **STL** (`.stl`) |
+| [`macros/ExportSTEP_PartAndAssembly.swp`](./macros/ExportSTEP_PartAndAssembly.swp) | Готовый макрос экспорта в **STEP** (`.STEP`) |
+| [`macros/ExportSTL_PartAndAssembly.swp`](./macros/ExportSTL_PartAndAssembly.swp) | Готовый макрос экспорта в **STL** (`.stl`) |
 | [`src/ExportSTEP_PartAndAssembly.bas`](./src/ExportSTEP_PartAndAssembly.bas) | Исходный код STEP-макроса в UTF-8 (для просмотра на GitHub) |
 | [`src/ExportSTL_PartAndAssembly.bas`](./src/ExportSTL_PartAndAssembly.bas) | Исходный код STL-макроса в UTF-8 (для просмотра на GitHub) |
 
